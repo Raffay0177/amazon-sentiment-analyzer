@@ -82,7 +82,13 @@ def preprocess_text(text, nlp, stop_words):
 def load_and_preprocess_data(nlp, stop_words):
     """Load and preprocess the dataset."""
     print("📁 Loading Amazon review dataset...")
-    df = pd.read_csv('train.csv')
+    # Try to load the full dataset, fallback to sample if not available
+    try:
+        df = pd.read_csv('train.csv')
+        print("✅ Loaded full dataset")
+    except FileNotFoundError:
+        print("⚠️ Full dataset not found, using sample dataset")
+        df = pd.read_csv('sample_dataset.csv')
     
     print(f"📊 Dataset shape: {df.shape}")
     print(f"📋 Columns: {list(df.columns)}")

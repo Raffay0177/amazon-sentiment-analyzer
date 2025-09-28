@@ -48,7 +48,8 @@ Thumbs.db
 # Logs
 *.log
 
-# Data files (optional - remove if you want to include them)
-# *.csv
-# *.json
-# *.xlsx
+# Large dataset files (too big for GitHub)
+train.csv
+test.csv
+*.pkl
+*.joblib

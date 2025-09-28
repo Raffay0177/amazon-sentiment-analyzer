@@ -109,8 +109,8 @@ amazon-review-sentiment-analyzer/
 ├── amazon_sentiment_analyzer.ipynb # Jupyter notebook version
 ├── requirements.txt                # Python dependencies
 ├── README.md                      # This file
-├── train.csv                      # Training dataset (3.6M+ reviews)
-└── test.csv                       # Test dataset
+├── sample_dataset.csv             # Sample dataset (10 reviews)
+└── train.csv                      # Full dataset (3.6M+ reviews) - not included in repo
 ```
 
 ## 🎮 Interactive Commands
